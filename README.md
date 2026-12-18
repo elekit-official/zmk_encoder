@@ -24,15 +24,15 @@ ZMK v0.4で動作確認しています。
 `remotes` セクションに追記：
 
 ```yaml
-- name: abababababababa
-  url-base: https://github.com/abababababababa
+- name: elekit-official
+  url-base: https://github.com/elekit-official
 ```
 
 `projects` セクションに追記：
 
 ```yaml
 - name: zmk_encoder
-  remote: abababababababa
+  remote: elekit-official
   revision: main
   path: modules/zmk_encoder
 ```
